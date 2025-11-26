@@ -1,0 +1,29 @@
+[
+  { "nullifiers": 1,
+    "commitments": 1
+  },
+  { "nullifiers": 1,
+    "commitments": 2
+  },
+  { "nullifiers": 1,
+    "commitments": 3
+  },
+  { "nullifiers": 2,
+    "commitments": 1
+  },
+  { "nullifiers": 2,
+    "commitments": 2
+  },
+  { "nullifiers": 2,
+    "commitments": 3
+  },
+  { "nullifiers": 3,
+    "commitments": 1
+  },
+  { "nullifiers": 3,
+    "commitments": 2
+  },
+  { "nullifiers": 3,
+    "commitments": 3
+  }
+]
